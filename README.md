@@ -1,0 +1,1 @@
+# anonimizador-de-documento
